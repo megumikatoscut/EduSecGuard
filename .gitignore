@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+db_config.json
+
+# Runtime data
+backups/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Build outputs
+build/
+dist/
+*.spec
+!SCUTAcademicPlatform.spec
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# LaTeX and rendered temporary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.listing
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+SCUT_English_Report/temp/
+SCUT_English_Report/render_check/
+
+# Large/private reference material
+报告参考文献/
+project_requirements.txt
+SCUT_English_Report/
+*.pdf
+*.docx
+*.pptx

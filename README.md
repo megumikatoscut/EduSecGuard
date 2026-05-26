@@ -2,6 +2,10 @@
 
 EduSecGuard is a PyQt5 desktop application for academic records management with database security features. It supports student, teacher, and administrator workflows, and includes authentication hardening, RBAC checks, audit logging, security alerts, sensitive-field protection, and backup verification.
 
+## Course Project Statement
+
+This repository is an undergraduate coursework project for the **Computer Security and Data Security** course at **South China University of Technology (SCUT)**. The project is developed for academic learning, course demonstration, and project evaluation purposes. It focuses on applying database security, identity authentication, role-based access control, audit logging, sensitive data protection, and backup recovery mechanisms to an academic records management scenario.
+
 ## Features
 
 - Student, teacher, and administrator desktop UI built with PyQt5.
